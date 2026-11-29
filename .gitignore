@@ -1,0 +1,14 @@
+.DS_Store
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+.metadata/
+Debug/
+Release/

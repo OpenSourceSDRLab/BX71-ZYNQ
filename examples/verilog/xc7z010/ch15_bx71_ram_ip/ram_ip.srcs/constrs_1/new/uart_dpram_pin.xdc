@@ -1,0 +1,11 @@
+set_property PACKAGE_PIN U18 [get_ports clk]
+set_property PACKAGE_PIN T19 [get_ports reset_n]
+set_property PACKAGE_PIN E19 [get_ports key_in]
+set_property PACKAGE_PIN J19 [get_ports uart_rx]
+set_property PACKAGE_PIN K19 [get_ports uart_tx]
+set_property IOSTANDARD LVCMOS33 [get_ports clk]
+set_property IOSTANDARD LVCMOS33 [get_ports key_in]
+set_property IOSTANDARD LVCMOS33 [get_ports reset_n]
+set_property IOSTANDARD LVCMOS33 [get_ports uart_rx]
+set_property IOSTANDARD LVCMOS33 [get_ports uart_tx]
+

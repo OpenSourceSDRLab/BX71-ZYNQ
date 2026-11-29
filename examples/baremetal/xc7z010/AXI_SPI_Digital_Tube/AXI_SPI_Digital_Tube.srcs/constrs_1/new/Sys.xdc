@@ -1,0 +1,15 @@
+
+set_property IOSTANDARD LVCMOS33 [get_ports {spi_rtl_0_ss_io[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports spi_rtl_0_io0_io]
+set_property IOSTANDARD LVCMOS33 [get_ports spi_rtl_0_io1_io]
+set_property IOSTANDARD LVCMOS33 [get_ports spi_rtl_0_sck_io]
+set_property PACKAGE_PIN D20 [get_ports spi_rtl_0_io0_io]
+set_property PACKAGE_PIN E19 [get_ports spi_rtl_0_sck_io]
+set_property PACKAGE_PIN F17 [get_ports {spi_rtl_0_ss_io[0]}]
+
+set_property IOSTANDARD LVCMOS33 [get_ports {ss_o_0[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports io0_o_0]
+set_property IOSTANDARD LVCMOS33 [get_ports sck_o_0]
+set_property PACKAGE_PIN A20 [get_ports {ss_o_0[0]}]
+set_property PACKAGE_PIN C20 [get_ports sck_o_0]
+set_property PACKAGE_PIN B19 [get_ports io0_o_0]

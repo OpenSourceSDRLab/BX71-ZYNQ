@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER Digital_Tube_8Bits
+	OPTION supported_peripherals = (Digital_Tube_8Bits);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = Digital_Tube_8Bits;
+END DRIVER
